@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 About Me
 
-
+- 🔬 **Research Fellow** at [Stamford University Bangladesh](https://www.stamforduniversity.edu.bd/index.php/stamford/profile_details/MA%202607%2002483), Dhaka, Bangladesh
 - 🔬 **Research Assistant** at [ELITE Research Lab](https://elitelab.ai/), NYC, USA *(Remote)*
 - 🎓 **Graduate Student** — focused on AI & Intelligent Systems
 - 🤖 Research interests: **Computer Vision**, **Multimodal AI**, **Federated Learning** & **Quantum Machine Learning**
